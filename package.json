@@ -1,0 +1,10 @@
+{
+  "name": "ara1301",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "ARA 1301 \u00b7 Guia de Hist\u00f3ria Local \u2014 conta hist\u00f3rias e roteiros de hist\u00f3ria local (fam\u00edlia ARA 13xx)",
+  "engines": {
+    "node": ">=22"
+  }
+}
